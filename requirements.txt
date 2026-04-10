@@ -1,0 +1,4 @@
+yt-dlp
+openai-whisper
+setuptools
+# ffmpeg must be installed on the system (e.g., sudo apt install ffmpeg)
